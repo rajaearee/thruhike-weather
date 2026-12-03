@@ -1,3 +1,4 @@
+# Builds migrations.json once a day from iNaturalist counts (served at data.trailheadinteractive.app).
 name: Daily live migrations
 on:
   schedule:
