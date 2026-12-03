@@ -16,7 +16,7 @@ const REGIONS = {
   banff:           { name: 'Banff Townsite',   lat: 51.1784,  lon: -115.5708, alt: 1397, tz: 'America/Edmonton' },
   rocky_mountain:  { name: 'Estes Park',       lat: 40.3772,  lon: -105.5217, alt: 2293, tz: 'America/Denver' }
 };
-const UA = 'ThruHikeGame/1.0 github.com/rajaearee/thruhike-weather';
+const UA = 'ThruHikeGame/1.0 (+https://trailheadinteractive.app)';
 const toF = c => Math.round(c * 9 / 5 + 32);
 const localDate = (iso, tz) => new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(iso));
 const sleep = ms => new Promise(r => setTimeout(r, ms));

@@ -55,7 +55,7 @@ const AREAS = {
 };
 
 const API = 'https://api.inaturalist.org/v1';
-const UA = 'ThruHikeGame/1.0 github.com/rajaearee/thruhike-weather';
+const UA = 'ThruHikeGame/1.0 (+https://trailheadinteractive.app)';
 const WINDOW_DAYS = 14;
 const MIN_REPORTS = 4;    // fewer than this in 14 days is too few to call a surge
 const MIN_TIMES = 2.5;    // the 14-day share must be at least this many times the year's
