@@ -1,82 +1,99 @@
 {
  "version": 1,
- "updated": "2026-11-25T16:04:24.487Z",
+ "updated": "2026-12-03T06:51:03.113Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
  "regions": {
   "san_bernardino": [
    {
-    "species": "acorn_wood_pecker_sb",
-    "reports": 10,
-    "times": 3
+    "species": "red_crossbill",
+    "reports": 4,
+    "times": 18.3
    },
    {
-    "species": "red_tailed_hawk_sb",
-    "reports": 6,
-    "times": 2.5
+    "species": "american_kestrel_sb",
+    "reports": 4,
+    "times": 3.8
    }
   ],
   "coastal": [
    {
     "species": "brant_goose",
-    "reports": 13,
-    "times": 14.8
+    "reports": 19,
+    "times": 14.5
    },
    {
-    "species": "california_newt",
-    "reports": 15,
-    "times": 5.1
+    "species": "california_giant_salamander",
+    "reports": 12,
+    "times": 3.3
    }
   ],
   "mojave_desert": [
    {
-    "species": "queen_butterfly",
-    "reports": 31,
-    "times": 3.9
+    "species": "common_raven_mojave",
+    "reports": 21,
+    "times": 3
    },
    {
-    "species": "phainopepla",
-    "reports": 23,
-    "times": 3.4
+    "species": "rock_wren_mojave",
+    "reports": 6,
+    "times": 2.6
    }
   ],
-  "sierra_nevada": [],
-  "blue_mountains": [
+  "sierra_nevada": [
    {
-    "species": "cunninghams_skink_bluemtns",
-    "reports": 6,
-    "times": 4.1
+    "species": "black_bear",
+    "reports": 5,
+    "times": 5.3
    },
+   {
+    "species": "black_bear_morph",
+    "reports": 5,
+    "times": 5.3
+   }
+  ],
+  "blue_mountains": [
    {
     "species": "tawny_frogmouth_bluemtns",
     "reports": 5,
-    "times": 3.3
-   }
-  ],
-  "atlantic_forest": [],
-  "banff": [
-   {
-    "species": "american_dipper_banff",
-    "reports": 5,
-    "times": 11.5
+    "times": 3.5
    },
    {
-    "species": "mule_deer_banff",
-    "reports": 8,
+    "species": "eastern_blue_tongue_bluemtns",
+    "reports": 6,
+    "times": 3.5
+   }
+  ],
+  "atlantic_forest": [
+   {
+    "species": "maroon_bellied_parakeet_mataatl",
+    "reports": 7,
+    "times": 4.1
+   },
+   {
+    "species": "golden_orb_weaver_mataatl",
+    "reports": 7,
+    "times": 3.4
+   }
+  ],
+  "banff": [
+   {
+    "species": "bighorn_sheep_banff",
+    "reports": 6,
     "times": 4.3
    }
   ],
   "rocky_mountain": [
    {
-    "species": "black_billed_magpie_rmnp",
-    "reports": 11,
-    "times": 4.6
+    "species": "mule_deer_rmnp",
+    "reports": 12,
+    "times": 5
    },
    {
-    "species": "mule_deer_rmnp",
-    "reports": 18,
-    "times": 3.9
+    "species": "black_billed_magpie_rmnp",
+    "reports": 6,
+    "times": 4.9
    }
   ],
   "sky_islands": []
