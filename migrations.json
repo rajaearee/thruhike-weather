@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03T06:51:03.113Z",
+ "updated": "2026-12-04T07:04:27.470Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,35 +9,35 @@
    {
     "species": "red_crossbill",
     "reports": 4,
-    "times": 18.3
+    "times": 16.9
    },
    {
     "species": "american_kestrel_sb",
     "reports": 4,
-    "times": 3.8
+    "times": 3.5
    }
   ],
   "coastal": [
    {
     "species": "brant_goose",
     "reports": 19,
-    "times": 14.5
+    "times": 13.4
    },
    {
     "species": "california_giant_salamander",
-    "reports": 12,
-    "times": 3.3
+    "reports": 13,
+    "times": 3.5
    }
   ],
   "mojave_desert": [
    {
-    "species": "common_raven_mojave",
-    "reports": 21,
-    "times": 3
+    "species": "rock_wren_mojave",
+    "reports": 8,
+    "times": 3.2
    },
    {
-    "species": "rock_wren_mojave",
-    "reports": 6,
+    "species": "says_phoebe",
+    "reports": 8,
     "times": 2.6
    }
   ],
@@ -45,24 +45,24 @@
    {
     "species": "black_bear",
     "reports": 5,
-    "times": 5.3
+    "times": 5
    },
    {
     "species": "black_bear_morph",
     "reports": 5,
-    "times": 5.3
+    "times": 5
    }
   ],
   "blue_mountains": [
    {
-    "species": "tawny_frogmouth_bluemtns",
-    "reports": 5,
-    "times": 3.5
-   },
-   {
     "species": "eastern_blue_tongue_bluemtns",
     "reports": 6,
-    "times": 3.5
+    "times": 3.4
+   },
+   {
+    "species": "common_brown_butterfly_bluemtns",
+    "reports": 7,
+    "times": 3
    }
   ],
   "atlantic_forest": [
@@ -74,28 +74,34 @@
    {
     "species": "golden_orb_weaver_mataatl",
     "reports": 7,
-    "times": 3.4
+    "times": 3.3
    }
   ],
   "banff": [
    {
     "species": "bighorn_sheep_banff",
     "reports": 6,
-    "times": 4.3
+    "times": 4.2
    }
   ],
   "rocky_mountain": [
    {
     "species": "mule_deer_rmnp",
     "reports": 12,
-    "times": 5
+    "times": 5.3
    },
    {
     "species": "black_billed_magpie_rmnp",
     "reports": 6,
-    "times": 4.9
+    "times": 5.2
    }
   ],
-  "sky_islands": []
+  "sky_islands": [
+   {
+    "species": "aberts_squirrel_sky",
+    "reports": 4,
+    "times": 5
+   }
+  ]
  }
 }
