@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T07:04:27.470Z",
+ "updated": "2026-12-04T18:28:47.206Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,7 +9,7 @@
    {
     "species": "red_crossbill",
     "reports": 4,
-    "times": 16.9
+    "times": 16.6
    },
    {
     "species": "american_kestrel_sb",
@@ -21,19 +21,19 @@
    {
     "species": "brant_goose",
     "reports": 19,
-    "times": 13.4
+    "times": 13.3
    },
    {
     "species": "california_giant_salamander",
     "reports": 13,
-    "times": 3.5
+    "times": 3.4
    }
   ],
   "mojave_desert": [
    {
     "species": "rock_wren_mojave",
     "reports": 8,
-    "times": 3.2
+    "times": 3.1
    },
    {
     "species": "says_phoebe",
@@ -57,24 +57,24 @@
    {
     "species": "eastern_blue_tongue_bluemtns",
     "reports": 6,
-    "times": 3.4
+    "times": 3.3
    },
    {
     "species": "common_brown_butterfly_bluemtns",
     "reports": 7,
-    "times": 3
+    "times": 2.9
    }
   ],
   "atlantic_forest": [
    {
     "species": "maroon_bellied_parakeet_mataatl",
     "reports": 7,
-    "times": 4.1
+    "times": 4
    },
    {
     "species": "golden_orb_weaver_mataatl",
     "reports": 7,
-    "times": 3.3
+    "times": 3.2
    }
   ],
   "banff": [
@@ -100,7 +100,7 @@
    {
     "species": "aberts_squirrel_sky",
     "reports": 4,
-    "times": 5
+    "times": 4.9
    }
   ]
  }
