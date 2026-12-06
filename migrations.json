@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-05T18:29:34.787Z",
+ "updated": "2026-12-06T18:21:06.862Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,90 +9,95 @@
    {
     "species": "red_crossbill",
     "reports": 4,
-    "times": 14.8
+    "times": 15.1
    },
    {
-    "species": "bald_eagle",
+    "species": "pine_siskin",
     "reports": 4,
-    "times": 3.3
+    "times": 10.4
    }
   ],
   "coastal": [
    {
     "species": "brant_goose",
-    "reports": 21,
-    "times": 13.8
+    "reports": 23,
+    "times": 14.2
    },
    {
-    "species": "california_giant_salamander",
-    "reports": 13,
-    "times": 3.4
+    "species": "black_bellied_slender_salamander",
+    "reports": 4,
+    "times": 3.7
    }
   ],
   "mojave_desert": [
    {
     "species": "rock_wren_mojave",
-    "reports": 7,
-    "times": 2.8
+    "reports": 8,
+    "times": 3.1
+   },
+   {
+    "species": "mourning_dove_mojave",
+    "reports": 9,
+    "times": 2.6
    }
   ],
   "sierra_nevada": [
    {
     "species": "black_bear",
-    "reports": 6,
-    "times": 5.8
+    "reports": 5,
+    "times": 5.4
    },
    {
     "species": "black_bear_morph",
-    "reports": 6,
-    "times": 5.8
+    "reports": 5,
+    "times": 5.4
    }
   ],
   "blue_mountains": [
    {
-    "species": "eastern_blue_tongue_bluemtns",
+    "species": "tawny_frogmouth_bluemtns",
     "reports": 7,
-    "times": 3.9
+    "times": 4.5
    },
    {
-    "species": "tawny_frogmouth_bluemtns",
-    "reports": 4,
-    "times": 2.9
+    "species": "eastern_blue_tongue_bluemtns",
+    "reports": 7,
+    "times": 3.8
    }
   ],
   "atlantic_forest": [
    {
-    "species": "maroon_bellied_parakeet_mataatl",
-    "reports": 7,
-    "times": 4.3
+    "species": "brown_throated_sloth_mataatl",
+    "reports": 4,
+    "times": 3.6
    },
    {
-    "species": "south_american_coati_mataatl",
-    "reports": 6,
-    "times": 2.9
+    "species": "maroon_bellied_parakeet_mataatl",
+    "reports": 5,
+    "times": 3.4
    }
   ],
   "banff": [
    {
     "species": "canada_jay_banff",
     "reports": 4,
-    "times": 4.8
+    "times": 4.7
    },
    {
     "species": "bighorn_sheep_banff",
     "reports": 6,
-    "times": 3.4
+    "times": 3.3
    }
   ],
   "rocky_mountain": [
    {
     "species": "black_billed_magpie_rmnp",
     "reports": 8,
-    "times": 5.9
+    "times": 6.4
    },
    {
     "species": "mule_deer_rmnp",
-    "reports": 14,
+    "reports": 13,
     "times": 5.3
    }
   ],
