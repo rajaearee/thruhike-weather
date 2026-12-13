@@ -1,44 +1,44 @@
 {
  "version": 1,
- "updated": "2026-12-12T02:56:43.997Z",
+ "updated": "2026-12-13T01:39:13.994Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
  "regions": {
   "san_bernardino": [
    {
-    "species": "hermit_thrush_sb",
-    "reports": 5,
-    "times": 21.7
+    "species": "pine_siskin",
+    "reports": 7,
+    "times": 22.3
    },
    {
-    "species": "red_crossbill",
-    "reports": 4,
-    "times": 19.3
+    "species": "western_toad_sb",
+    "reports": 6,
+    "times": 3.4
    }
   ],
   "coastal": [
    {
     "species": "brant_goose",
     "reports": 19,
-    "times": 14.1
+    "times": 15.5
    },
    {
     "species": "black_bellied_slender_salamander",
     "reports": 5,
-    "times": 6.2
+    "times": 6.8
    }
   ],
   "mojave_desert": [
    {
-    "species": "rock_wren_mojave",
-    "reports": 6,
+    "species": "mourning_dove_mojave",
+    "reports": 8,
     "times": 2.9
    },
    {
-    "species": "mourning_dove_mojave",
-    "reports": 8,
-    "times": 2.8
+    "species": "ladder_backed_woodpecker",
+    "reports": 6,
+    "times": 2.6
    }
   ],
   "sierra_nevada": [],
@@ -46,43 +46,38 @@
    {
     "species": "tawny_frogmouth_bluemtns",
     "reports": 7,
-    "times": 4.3
+    "times": 4.1
    },
    {
     "species": "common_brown_butterfly_bluemtns",
     "reports": 9,
-    "times": 2.9
+    "times": 2.8
    }
   ],
   "atlantic_forest": [
    {
-    "species": "ruddy_daggerwing_mataatl",
+    "species": "black_witch_moth_mataatl",
     "reports": 4,
-    "times": 6.8
-   },
-   {
-    "species": "south_american_coati_mataatl",
-    "reports": 4,
-    "times": 2.9
+    "times": 2.6
    }
   ],
   "banff": [
    {
     "species": "common_raven_banff",
-    "reports": 10,
-    "times": 4.7
+    "reports": 9,
+    "times": 4.5
    },
    {
     "species": "canada_jay_banff",
     "reports": 4,
-    "times": 3.4
+    "times": 3.6
    }
   ],
   "rocky_mountain": [
    {
     "species": "elk_rmnp",
-    "reports": 8,
-    "times": 3.8
+    "reports": 9,
+    "times": 4.2
    },
    {
     "species": "mule_deer_rmnp",
@@ -94,12 +89,12 @@
    {
     "species": "goulds_wild_turkey_sky",
     "reports": 7,
-    "times": 8.3
+    "times": 9.4
    },
    {
     "species": "mexican_jay_sky",
-    "reports": 6,
-    "times": 5.2
+    "reports": 5,
+    "times": 5
    }
   ]
  }
