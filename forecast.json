@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T06:33:12.250Z",
+ "updated": "2026-12-16T04:17:06.139Z",
  "credit": "Weather data from MET Norway",
  "source": "https://api.met.no/",
  "regions": {
@@ -9,14 +9,6 @@
    "stationElevationFt": 6749,
    "tz": "America/Los_Angeles",
    "days": [
-    {
-     "date": "2026-12-14",
-     "highF": 47,
-     "lowF": 31,
-     "rainMm": 0,
-     "rainChance": 0.03,
-     "readings": 24
-    },
     {
      "date": "2026-12-15",
      "highF": 54,
@@ -27,32 +19,32 @@
     },
     {
      "date": "2026-12-16",
-     "highF": 54,
-     "lowF": 33,
+     "highF": 53,
+     "lowF": 32,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 24
     },
     {
      "date": "2026-12-17",
-     "highF": 53,
+     "highF": 55,
      "lowF": 34,
+     "rainMm": 0,
+     "rainChance": 0.03,
+     "readings": 24
+    },
+    {
+     "date": "2026-12-18",
+     "highF": 54,
+     "lowF": 36,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 13
     },
     {
-     "date": "2026-12-18",
-     "highF": 55,
-     "lowF": 36,
-     "rainMm": 0,
-     "rainChance": 0.03,
-     "readings": 4
-    },
-    {
      "date": "2026-12-19",
-     "highF": 59,
-     "lowF": 41,
+     "highF": 58,
+     "lowF": 38,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
@@ -60,31 +52,31 @@
     {
      "date": "2026-12-20",
      "highF": 56,
-     "lowF": 37,
-     "rainMm": 0,
+     "lowF": 34,
+     "rainMm": 0.1,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-21",
-     "highF": 38,
-     "lowF": 20,
-     "rainMm": 12.6,
+     "highF": 36,
+     "lowF": 18,
+     "rainMm": 13.9,
      "rainChance": 0.9,
      "readings": 4
     },
     {
      "date": "2026-12-22",
-     "highF": 30,
-     "lowF": 14,
+     "highF": 27,
+     "lowF": 11,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-23",
-     "highF": 35,
-     "lowF": 15,
+     "highF": 37,
+     "lowF": 13,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
@@ -97,14 +89,6 @@
    "tz": "America/Los_Angeles",
    "days": [
     {
-     "date": "2026-12-14",
-     "highF": 62,
-     "lowF": 34,
-     "rainMm": 0,
-     "rainChance": 0.03,
-     "readings": 24
-    },
-    {
      "date": "2026-12-15",
      "highF": 60,
      "lowF": 28,
@@ -114,19 +98,19 @@
     },
     {
      "date": "2026-12-16",
-     "highF": 60,
-     "lowF": 27,
+     "highF": 59,
+     "lowF": 26,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 24
     },
     {
      "date": "2026-12-17",
-     "highF": 56,
-     "lowF": 28,
+     "highF": 60,
+     "lowF": 29,
      "rainMm": 0,
      "rainChance": 0.03,
-     "readings": 13
+     "readings": 24
     },
     {
      "date": "2026-12-18",
@@ -134,12 +118,12 @@
      "lowF": 33,
      "rainMm": 0,
      "rainChance": 0.03,
-     "readings": 4
+     "readings": 13
     },
     {
      "date": "2026-12-19",
-     "highF": 60,
-     "lowF": 37,
+     "highF": 63,
+     "lowF": 36,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
@@ -147,33 +131,33 @@
     {
      "date": "2026-12-20",
      "highF": 58,
-     "lowF": 40,
-     "rainMm": 1.4,
-     "rainChance": 0.5,
-     "readings": 4
-    },
-    {
-     "date": "2026-12-21",
-     "highF": 41,
-     "lowF": 25,
-     "rainMm": 23.9,
+     "lowF": 42,
+     "rainMm": 15.4,
      "rainChance": 0.9,
      "readings": 4
     },
     {
+     "date": "2026-12-21",
+     "highF": 35,
+     "lowF": 25,
+     "rainMm": 4.6,
+     "rainChance": 0.75,
+     "readings": 4
+    },
+    {
      "date": "2026-12-22",
-     "highF": 31,
-     "lowF": 5,
+     "highF": 32,
+     "lowF": 8,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-23",
-     "highF": 38,
-     "lowF": 11,
-     "rainMm": 0.7,
-     "rainChance": 0.25,
+     "highF": 40,
+     "lowF": 8,
+     "rainMm": 0,
+     "rainChance": 0.03,
      "readings": 4
     }
    ]
@@ -183,14 +167,6 @@
    "stationElevationFt": 30,
    "tz": "America/Los_Angeles",
    "days": [
-    {
-     "date": "2026-12-14",
-     "highF": 71,
-     "lowF": 52,
-     "rainMm": 0,
-     "rainChance": 0.03,
-     "readings": 24
-    },
     {
      "date": "2026-12-15",
      "highF": 73,
@@ -202,62 +178,62 @@
     {
      "date": "2026-12-16",
      "highF": 74,
-     "lowF": 56,
+     "lowF": 55,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 24
     },
     {
      "date": "2026-12-17",
+     "highF": 73,
+     "lowF": 54,
+     "rainMm": 0,
+     "rainChance": 0.03,
+     "readings": 24
+    },
+    {
+     "date": "2026-12-18",
      "highF": 69,
-     "lowF": 56,
+     "lowF": 55,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 13
     },
     {
-     "date": "2026-12-18",
-     "highF": 69,
-     "lowF": 56,
-     "rainMm": 0,
-     "rainChance": 0.03,
-     "readings": 4
-    },
-    {
      "date": "2026-12-19",
-     "highF": 72,
-     "lowF": 58,
+     "highF": 71,
+     "lowF": 57,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-20",
-     "highF": 70,
-     "lowF": 58,
-     "rainMm": 0.1,
-     "rainChance": 0.03,
+     "highF": 69,
+     "lowF": 59,
+     "rainMm": 0.5,
+     "rainChance": 0.25,
      "readings": 4
     },
     {
      "date": "2026-12-21",
      "highF": 64,
-     "lowF": 62,
-     "rainMm": 5.5,
+     "lowF": 59,
+     "rainMm": 4.6,
      "rainChance": 0.75,
      "readings": 4
     },
     {
      "date": "2026-12-22",
-     "highF": 58,
-     "lowF": 53,
+     "highF": 59,
+     "lowF": 51,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-23",
-     "highF": 60,
+     "highF": 62,
      "lowF": 47,
      "rainMm": 0,
      "rainChance": 0.03,
@@ -271,14 +247,6 @@
    "tz": "America/Los_Angeles",
    "days": [
     {
-     "date": "2026-12-14",
-     "highF": 62,
-     "lowF": 45,
-     "rainMm": 0,
-     "rainChance": 0.03,
-     "readings": 24
-    },
-    {
      "date": "2026-12-15",
      "highF": 64,
      "lowF": 47,
@@ -288,7 +256,7 @@
     },
     {
      "date": "2026-12-16",
-     "highF": 66,
+     "highF": 65,
      "lowF": 48,
      "rainMm": 0,
      "rainChance": 0.03,
@@ -296,23 +264,23 @@
     },
     {
      "date": "2026-12-17",
-     "highF": 63,
-     "lowF": 47,
+     "highF": 66,
+     "lowF": 48,
+     "rainMm": 0,
+     "rainChance": 0.03,
+     "readings": 24
+    },
+    {
+     "date": "2026-12-18",
+     "highF": 66,
+     "lowF": 50,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 13
     },
     {
-     "date": "2026-12-18",
-     "highF": 65,
-     "lowF": 50,
-     "rainMm": 0,
-     "rainChance": 0.03,
-     "readings": 4
-    },
-    {
      "date": "2026-12-19",
-     "highF": 70,
+     "highF": 71,
      "lowF": 55,
      "rainMm": 0,
      "rainChance": 0.03,
@@ -321,22 +289,22 @@
     {
      "date": "2026-12-20",
      "highF": 71,
-     "lowF": 56,
+     "lowF": 57,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-21",
-     "highF": 61,
-     "lowF": 46,
-     "rainMm": 0.2,
+     "highF": 60,
+     "lowF": 45,
+     "rainMm": 0.3,
      "rainChance": 0.25,
      "readings": 4
     },
     {
      "date": "2026-12-22",
-     "highF": 46,
+     "highF": 47,
      "lowF": 37,
      "rainMm": 0,
      "rainChance": 0.03,
@@ -345,7 +313,7 @@
     {
      "date": "2026-12-23",
      "highF": 49,
-     "lowF": 35,
+     "lowF": 36,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
@@ -358,14 +326,6 @@
    "tz": "Australia/Sydney",
    "days": [
     {
-     "date": "2026-12-15",
-     "highF": 89,
-     "lowF": 58,
-     "rainMm": 0.4,
-     "rainChance": 0.25,
-     "readings": 24
-    },
-    {
      "date": "2026-12-16",
      "highF": 74,
      "lowF": 57,
@@ -375,57 +335,65 @@
     },
     {
      "date": "2026-12-17",
-     "highF": 89,
-     "lowF": 56,
+     "highF": 88,
+     "lowF": 58,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 24
     },
     {
      "date": "2026-12-18",
-     "highF": 67,
-     "lowF": 57,
-     "rainMm": 2.3,
-     "rainChance": 0.5,
-     "readings": 9
+     "highF": 65,
+     "lowF": 55,
+     "rainMm": 0.8,
+     "rainChance": 0.25,
+     "readings": 24
     },
     {
      "date": "2026-12-19",
-     "highF": 60,
-     "lowF": 55,
-     "rainMm": 2.9,
-     "rainChance": 0.5,
-     "readings": 4
+     "highF": 57,
+     "lowF": 53,
+     "rainMm": 10.9,
+     "rainChance": 0.9,
+     "readings": 9
     },
     {
      "date": "2026-12-20",
-     "highF": 70,
-     "lowF": 53,
-     "rainMm": 0,
-     "rainChance": 0.03,
+     "highF": 68,
+     "lowF": 50,
+     "rainMm": 0.6,
+     "rainChance": 0.25,
      "readings": 4
     },
     {
      "date": "2026-12-21",
      "highF": 79,
-     "lowF": 51,
+     "lowF": 46,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-22",
-     "highF": 81,
-     "lowF": 56,
-     "rainMm": 4.3,
-     "rainChance": 0.75,
+     "highF": 86,
+     "lowF": 52,
+     "rainMm": 0,
+     "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-23",
-     "highF": 70,
-     "lowF": 53,
-     "rainMm": 5,
+     "highF": 79,
+     "lowF": 59,
+     "rainMm": 12.5,
+     "rainChance": 0.9,
+     "readings": 4
+    },
+    {
+     "date": "2026-12-24",
+     "highF": 56,
+     "lowF": 52,
+     "rainMm": 4.4,
      "rainChance": 0.75,
      "readings": 4
     }
@@ -437,14 +405,6 @@
    "tz": "America/Sao_Paulo",
    "days": [
     {
-     "date": "2026-12-15",
-     "highF": 84,
-     "lowF": 69,
-     "rainMm": 4.5,
-     "rainChance": 0.75,
-     "readings": 24
-    },
-    {
      "date": "2026-12-16",
      "highF": 84,
      "lowF": 69,
@@ -454,58 +414,66 @@
     },
     {
      "date": "2026-12-17",
-     "highF": 79,
-     "lowF": 68,
-     "rainMm": 22.9,
+     "highF": 75,
+     "lowF": 66,
+     "rainMm": 28,
      "rainChance": 0.9,
-     "readings": 17
+     "readings": 24
     },
     {
      "date": "2026-12-18",
-     "highF": 73,
-     "lowF": 67,
-     "rainMm": 15.9,
-     "rainChance": 0.9,
-     "readings": 4
+     "highF": 78,
+     "lowF": 65,
+     "rainMm": 4,
+     "rainChance": 0.75,
+     "readings": 17
     },
     {
      "date": "2026-12-19",
-     "highF": 77,
-     "lowF": 66,
+     "highF": 80,
+     "lowF": 67,
      "rainMm": 9.6,
      "rainChance": 0.9,
      "readings": 4
     },
     {
      "date": "2026-12-20",
-     "highF": 81,
+     "highF": 75,
      "lowF": 67,
-     "rainMm": 6.2,
+     "rainMm": 5.3,
      "rainChance": 0.75,
      "readings": 4
     },
     {
      "date": "2026-12-21",
-     "highF": 80,
-     "lowF": 69,
-     "rainMm": 3.2,
+     "highF": 78,
+     "lowF": 70,
+     "rainMm": 7.7,
      "rainChance": 0.75,
      "readings": 4
     },
     {
      "date": "2026-12-22",
-     "highF": 80,
+     "highF": 79,
      "lowF": 69,
-     "rainMm": 1.5,
-     "rainChance": 0.5,
+     "rainMm": 4.6,
+     "rainChance": 0.75,
      "readings": 4
     },
     {
      "date": "2026-12-23",
-     "highF": 80,
+     "highF": 82,
+     "lowF": 67,
+     "rainMm": 1,
+     "rainChance": 0.5,
+     "readings": 4
+    },
+    {
+     "date": "2026-12-24",
+     "highF": 83,
      "lowF": 70,
-     "rainMm": 4.9,
-     "rainChance": 0.75,
+     "rainMm": 0.3,
+     "rainChance": 0.25,
      "readings": 4
     }
    ]
@@ -516,14 +484,6 @@
    "tz": "America/Edmonton",
    "days": [
     {
-     "date": "2026-12-14",
-     "highF": 28,
-     "lowF": 4,
-     "rainMm": 0.1,
-     "rainChance": 0.03,
-     "readings": 24
-    },
-    {
      "date": "2026-12-15",
      "highF": 30,
      "lowF": 9,
@@ -533,66 +493,66 @@
     },
     {
      "date": "2026-12-16",
-     "highF": 23,
-     "lowF": 4,
+     "highF": 22,
+     "lowF": 2,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 24
     },
     {
      "date": "2026-12-17",
-     "highF": 17,
-     "lowF": 6,
-     "rainMm": 0.8,
+     "highF": 25,
+     "lowF": 12,
+     "rainMm": 0.2,
      "rainChance": 0.25,
-     "readings": 14
+     "readings": 24
     },
     {
      "date": "2026-12-18",
-     "highF": 22,
-     "lowF": 10,
-     "rainMm": 3.2,
+     "highF": 23,
+     "lowF": 15,
+     "rainMm": 5,
      "rainChance": 0.75,
-     "readings": 4
+     "readings": 14
     },
     {
      "date": "2026-12-19",
-     "highF": 19,
-     "lowF": -2,
-     "rainMm": 2.7,
-     "rainChance": 0.5,
+     "highF": 17,
+     "lowF": -5,
+     "rainMm": 0.1,
+     "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-20",
-     "highF": 10,
-     "lowF": -2,
-     "rainMm": 0.8,
-     "rainChance": 0.25,
+     "highF": 16,
+     "lowF": -1,
+     "rainMm": 3.6,
+     "rainChance": 0.75,
      "readings": 4
     },
     {
      "date": "2026-12-21",
-     "highF": 13,
-     "lowF": 3,
-     "rainMm": 1.5,
+     "highF": 15,
+     "lowF": 0,
+     "rainMm": 2.1,
      "rainChance": 0.5,
      "readings": 4
     },
     {
      "date": "2026-12-22",
-     "highF": 2,
-     "lowF": -11,
-     "rainMm": 0,
+     "highF": 1,
+     "lowF": -13,
+     "rainMm": 0.1,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-23",
-     "highF": 1,
-     "lowF": -14,
-     "rainMm": 0,
-     "rainChance": 0.03,
+     "highF": 5,
+     "lowF": -15,
+     "rainMm": 1.8,
+     "rainChance": 0.5,
      "readings": 4
     }
    ]
@@ -603,14 +563,6 @@
    "tz": "America/Denver",
    "days": [
     {
-     "date": "2026-12-14",
-     "highF": 23,
-     "lowF": 8,
-     "rainMm": 0.7,
-     "rainChance": 0.25,
-     "readings": 24
-    },
-    {
      "date": "2026-12-15",
      "highF": 31,
      "lowF": 21,
@@ -620,66 +572,66 @@
     },
     {
      "date": "2026-12-16",
-     "highF": 26,
-     "lowF": 11,
-     "rainMm": 0.7,
+     "highF": 28,
+     "lowF": 12,
+     "rainMm": 0.6,
      "rainChance": 0.25,
      "readings": 24
     },
     {
      "date": "2026-12-17",
      "highF": 36,
-     "lowF": 11,
-     "rainMm": 1,
-     "rainChance": 0.5,
-     "readings": 14
+     "lowF": 13,
+     "rainMm": 0,
+     "rainChance": 0.03,
+     "readings": 24
     },
     {
      "date": "2026-12-18",
-     "highF": 31,
-     "lowF": 18,
+     "highF": 37,
+     "lowF": 12,
      "rainMm": 0.3,
      "rainChance": 0.25,
-     "readings": 4
+     "readings": 14
     },
     {
      "date": "2026-12-19",
-     "highF": 39,
-     "lowF": 33,
+     "highF": 40,
+     "lowF": 34,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-20",
-     "highF": 41,
-     "lowF": 33,
+     "highF": 42,
+     "lowF": 29,
      "rainMm": 0,
      "rainChance": 0.03,
      "readings": 4
     },
     {
      "date": "2026-12-21",
-     "highF": 46,
-     "lowF": 24,
-     "rainMm": 0.7,
-     "rainChance": 0.25,
-     "readings": 4
-    },
-    {
-     "date": "2026-12-22",
-     "highF": 29,
-     "lowF": 1,
-     "rainMm": 1.2,
+     "highF": 44,
+     "lowF": 25,
+     "rainMm": 1.1,
      "rainChance": 0.5,
      "readings": 4
     },
     {
+     "date": "2026-12-22",
+     "highF": 17,
+     "lowF": -8,
+     "rainMm": 4.5,
+     "rainChance": 0.75,
+     "readings": 4
+    },
+    {
      "date": "2026-12-23",
-     "highF": 7,
-     "lowF": -1,
-     "rainMm": 0.4,
-     "rainChance": 0.25,
+     "highF": 11,
+     "lowF": 1,
+     "rainMm": 3.1,
+     "rainChance": 0.75,
      "readings": 4
     }
    ]
