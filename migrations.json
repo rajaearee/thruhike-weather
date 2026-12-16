@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T07:09:17.834Z",
+ "updated": "2026-12-16T04:36:19.037Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,36 +9,36 @@
    {
     "species": "pine_siskin",
     "reports": 7,
-    "times": 18.7
+    "times": 18.2
    },
    {
     "species": "western_toad_sb",
     "reports": 6,
-    "times": 2.9
+    "times": 2.8
    }
   ],
   "coastal": [
    {
     "species": "snowy_plover",
-    "reports": 68,
-    "times": 17
+    "reports": 70,
+    "times": 17.1
    },
    {
     "species": "brant_goose",
     "reports": 16,
-    "times": 12.2
+    "times": 12
    }
   ],
   "mojave_desert": [
    {
     "species": "ladder_backed_woodpecker",
     "reports": 10,
-    "times": 3.8
+    "times": 3.6
    },
    {
-    "species": "desert_bighorn_mojave_morph",
-    "reports": 6,
-    "times": 3
+    "species": "mourning_dove_mojave",
+    "reports": 10,
+    "times": 3.1
    }
   ],
   "sierra_nevada": [],
@@ -46,40 +46,40 @@
    {
     "species": "common_brown_butterfly_bluemtns",
     "reports": 11,
-    "times": 2.9
+    "times": 3
    }
   ],
   "atlantic_forest": [
    {
     "species": "black_witch_moth_mataatl",
-    "reports": 6,
-    "times": 3.4
+    "reports": 7,
+    "times": 3.8
    }
   ],
   "banff": [
    {
     "species": "common_raven_banff",
     "reports": 8,
-    "times": 4.6
+    "times": 4.8
    },
    {
     "species": "black_billed_magpie_banff",
     "reports": 7,
-    "times": 2.8
+    "times": 2.9
    }
   ],
   "rocky_mountain": [
    {
     "species": "elk_rmnp",
-    "reports": 8,
-    "times": 4.2
+    "reports": 7,
+    "times": 3.8
    }
   ],
   "sky_islands": [
    {
     "species": "goulds_wild_turkey_sky",
     "reports": 7,
-    "times": 10.6
+    "times": 10.7
    },
    {
     "species": "mexican_jay_sky",
