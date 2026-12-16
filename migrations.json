@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T04:36:19.037Z",
+ "updated": "2026-12-16T19:42:35.609Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -21,12 +21,12 @@
    {
     "species": "snowy_plover",
     "reports": 70,
-    "times": 17.1
+    "times": 16.5
    },
    {
     "species": "brant_goose",
-    "reports": 16,
-    "times": 12
+    "reports": 17,
+    "times": 12.1
    }
   ],
   "mojave_desert": [
@@ -41,19 +41,30 @@
     "times": 3.1
    }
   ],
-  "sierra_nevada": [],
+  "sierra_nevada": [
+   {
+    "species": "black_bear",
+    "reports": 5,
+    "times": 6.7
+   },
+   {
+    "species": "black_bear_morph",
+    "reports": 5,
+    "times": 6.7
+   }
+  ],
   "blue_mountains": [
    {
     "species": "common_brown_butterfly_bluemtns",
     "reports": 11,
-    "times": 3
+    "times": 2.9
    }
   ],
   "atlantic_forest": [
    {
     "species": "black_witch_moth_mataatl",
     "reports": 7,
-    "times": 3.8
+    "times": 3.7
    }
   ],
   "banff": [
@@ -79,12 +90,12 @@
    {
     "species": "goulds_wild_turkey_sky",
     "reports": 7,
-    "times": 10.7
+    "times": 10.5
    },
    {
     "species": "mexican_jay_sky",
     "reports": 7,
-    "times": 7.8
+    "times": 7.7
    }
   ]
  }
