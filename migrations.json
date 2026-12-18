@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T16:08:18.139Z",
+ "updated": "2026-12-18T16:00:33.365Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,24 +9,19 @@
    {
     "species": "pine_siskin",
     "reports": 7,
-    "times": 22.3
-   },
-   {
-    "species": "western_toad_sb",
-    "reports": 6,
-    "times": 3.4
+    "times": 23.8
    }
   ],
   "coastal": [
    {
     "species": "snowy_plover",
-    "reports": 74,
-    "times": 16.7
+    "reports": 87,
+    "times": 17.6
    },
    {
     "species": "brant_goose",
-    "reports": 14,
-    "times": 9.6
+    "reports": 15,
+    "times": 9.7
    }
   ],
   "mojave_desert": [
@@ -45,12 +40,12 @@
    {
     "species": "black_bear",
     "reports": 5,
-    "times": 6.3
+    "times": 6.5
    },
    {
     "species": "black_bear_morph",
     "reports": 5,
-    "times": 6.3
+    "times": 6.5
    }
   ],
   "blue_mountains": [
@@ -64,12 +59,12 @@
    {
     "species": "tropical_house_gecko_mataatl",
     "reports": 4,
-    "times": 4.6
+    "times": 4.5
    },
    {
     "species": "black_witch_moth_mataatl",
     "reports": 7,
-    "times": 3.7
+    "times": 3.6
    }
   ],
   "banff": [
@@ -95,12 +90,12 @@
    {
     "species": "goulds_wild_turkey_sky",
     "reports": 7,
-    "times": 10.3
+    "times": 8.4
    },
    {
     "species": "mexican_jay_sky",
-    "reports": 7,
-    "times": 7.6
+    "reports": 6,
+    "times": 5.3
    }
   ]
  }
