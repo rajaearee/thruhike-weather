@@ -1,33 +1,39 @@
 {
  "version": 1,
- "updated": "2026-12-19T15:15:48.602Z",
+ "updated": "2026-12-20T15:30:08.565Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
  "regions": {
-  "san_bernardino": [],
+  "san_bernardino": [
+   {
+    "species": "red_tailed_hawk_sb",
+    "reports": 6,
+    "times": 2.8
+   }
+  ],
   "coastal": [
    {
     "species": "snowy_plover",
     "reports": 87,
-    "times": 18.1
+    "times": 19
    },
    {
     "species": "brant_goose",
-    "reports": 12,
-    "times": 8
+    "reports": 21,
+    "times": 12.3
    }
   ],
   "mojave_desert": [
    {
     "species": "desert_bighorn_mojave_morph",
     "reports": 9,
-    "times": 3.8
+    "times": 4
    },
    {
     "species": "ladder_backed_woodpecker",
     "reports": 11,
-    "times": 3.6
+    "times": 3.7
    }
   ],
   "sierra_nevada": [
@@ -46,19 +52,19 @@
    {
     "species": "cunninghams_skink_bluemtns",
     "reports": 6,
-    "times": 2.7
+    "times": 2.6
    }
   ],
   "atlantic_forest": [
    {
     "species": "tropical_house_gecko_mataatl",
-    "reports": 5,
-    "times": 5.2
+    "reports": 7,
+    "times": 6.7
    },
    {
     "species": "black_witch_moth_mataatl",
     "reports": 8,
-    "times": 3.9
+    "times": 3.8
    }
   ],
   "banff": [
@@ -73,23 +79,17 @@
     "times": 4.5
    }
   ],
-  "rocky_mountain": [
-   {
-    "species": "elk_rmnp",
-    "reports": 8,
-    "times": 4.6
-   }
-  ],
+  "rocky_mountain": [],
   "sky_islands": [
    {
     "species": "goulds_wild_turkey_sky",
-    "reports": 5,
-    "times": 4.9
+    "reports": 4,
+    "times": 3.5
    },
    {
     "species": "mexican_jay_sky",
-    "reports": 6,
-    "times": 4.3
+    "reports": 4,
+    "times": 2.6
    }
   ]
  }
