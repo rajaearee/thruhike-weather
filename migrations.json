@@ -1,38 +1,43 @@
 {
  "version": 1,
- "updated": "2026-12-21T19:32:30.546Z",
+ "updated": "2026-12-22T17:19:08.284Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
  "regions": {
   "san_bernardino": [
    {
-    "species": "american_kestrel_sb",
+    "species": "northern_harrier_sb",
     "reports": 4,
-    "times": 4.3
+    "times": 15
+   },
+   {
+    "species": "american_kestrel_sb",
+    "reports": 5,
+    "times": 5.1
    }
   ],
   "coastal": [
    {
     "species": "snowy_plover",
-    "reports": 88,
-    "times": 20.4
+    "reports": 87,
+    "times": 20.1
    },
    {
     "species": "brant_goose",
-    "reports": 19,
-    "times": 11.8
+    "reports": 17,
+    "times": 10.4
    }
   ],
   "mojave_desert": [
    {
     "species": "desert_bighorn_mojave_morph",
-    "reports": 7,
-    "times": 3.1
+    "reports": 6,
+    "times": 2.8
    },
    {
-    "species": "coyote_mojave",
-    "reports": 9,
+    "species": "verdin",
+    "reports": 14,
     "times": 2.8
    }
   ],
@@ -40,12 +45,12 @@
    {
     "species": "black_bear",
     "reports": 4,
-    "times": 3.9
+    "times": 3.8
    },
    {
     "species": "black_bear_morph",
     "reports": 4,
-    "times": 3.9
+    "times": 3.8
    }
   ],
   "blue_mountains": [
@@ -59,38 +64,32 @@
    {
     "species": "tropical_house_gecko_mataatl",
     "reports": 6,
-    "times": 5.5
+    "times": 5.7
    },
    {
     "species": "black_witch_moth_mataatl",
     "reports": 9,
-    "times": 4
+    "times": 4.1
    }
   ],
   "banff": [
    {
-    "species": "american_three_toed_woodpecker_banff",
-    "reports": 4,
-    "times": 13.4
+    "species": "elk_banff",
+    "reports": 6,
+    "times": 4.4
    },
    {
-    "species": "elk_banff",
+    "species": "common_raven_banff",
     "reports": 4,
     "times": 3
    }
   ],
-  "rocky_mountain": [
-   {
-    "species": "elk_rmnp",
-    "reports": 4,
-    "times": 3.9
-   }
-  ],
+  "rocky_mountain": [],
   "sky_islands": [
    {
     "species": "goulds_wild_turkey_sky",
     "reports": 4,
-    "times": 3.5
+    "times": 3.4
    }
   ]
  }
