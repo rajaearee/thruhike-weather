@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T17:19:08.284Z",
+ "updated": "2026-12-23T16:56:25.610Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,87 +9,93 @@
    {
     "species": "northern_harrier_sb",
     "reports": 4,
-    "times": 15
+    "times": 14.1
    },
    {
     "species": "american_kestrel_sb",
     "reports": 5,
-    "times": 5.1
+    "times": 4.8
    }
   ],
   "coastal": [
    {
     "species": "snowy_plover",
-    "reports": 87,
-    "times": 20.1
+    "reports": 91,
+    "times": 18.8
    },
    {
-    "species": "brant_goose",
-    "reports": 17,
-    "times": 10.4
+    "species": "santa_cruz_black_salamander",
+    "reports": 5,
+    "times": 12.4
    }
   ],
   "mojave_desert": [
    {
     "species": "desert_bighorn_mojave_morph",
-    "reports": 6,
-    "times": 2.8
+    "reports": 7,
+    "times": 3.3
    },
    {
-    "species": "verdin",
-    "reports": 14,
-    "times": 2.8
+    "species": "queen_butterfly",
+    "reports": 21,
+    "times": 2.9
    }
   ],
   "sierra_nevada": [
    {
     "species": "black_bear",
     "reports": 4,
-    "times": 3.8
+    "times": 3.5
    },
    {
     "species": "black_bear_morph",
     "reports": 4,
-    "times": 3.8
+    "times": 3.5
    }
   ],
   "blue_mountains": [
    {
-    "species": "cunninghams_skink_bluemtns",
-    "reports": 6,
-    "times": 2.7
+    "species": "fiddler_beetle_bluemtns",
+    "reports": 4,
+    "times": 5
    }
   ],
   "atlantic_forest": [
    {
     "species": "tropical_house_gecko_mataatl",
     "reports": 6,
-    "times": 5.7
+    "times": 5.6
    },
    {
     "species": "black_witch_moth_mataatl",
-    "reports": 9,
-    "times": 4.1
+    "reports": 10,
+    "times": 4.3
    }
   ],
   "banff": [
    {
-    "species": "elk_banff",
-    "reports": 6,
-    "times": 4.4
+    "species": "american_three_toed_woodpecker_banff",
+    "reports": 4,
+    "times": 11.4
    },
    {
-    "species": "common_raven_banff",
-    "reports": 4,
-    "times": 3
+    "species": "elk_banff",
+    "reports": 6,
+    "times": 4
    }
   ],
-  "rocky_mountain": [],
+  "rocky_mountain": [
+   {
+    "species": "elk_rmnp",
+    "reports": 6,
+    "times": 2.6
+   }
+  ],
   "sky_islands": [
    {
     "species": "goulds_wild_turkey_sky",
     "reports": 4,
-    "times": 3.4
+    "times": 4.2
    }
   ]
  }
