@@ -1,75 +1,75 @@
 {
  "version": 1,
- "updated": "2026-12-23T16:56:25.610Z",
+ "updated": "2026-12-24T16:55:24.649Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
  "regions": {
   "san_bernardino": [
    {
-    "species": "northern_harrier_sb",
-    "reports": 4,
-    "times": 14.1
-   },
-   {
     "species": "american_kestrel_sb",
     "reports": 5,
     "times": 4.8
+   },
+   {
+    "species": "red_tailed_hawk_sb",
+    "reports": 8,
+    "times": 2.7
    }
   ],
   "coastal": [
    {
     "species": "snowy_plover",
-    "reports": 91,
-    "times": 18.8
+    "reports": 92,
+    "times": 17.4
    },
    {
     "species": "santa_cruz_black_salamander",
     "reports": 5,
-    "times": 12.4
+    "times": 11.5
    }
   ],
   "mojave_desert": [
    {
     "species": "desert_bighorn_mojave_morph",
-    "reports": 7,
-    "times": 3.3
+    "reports": 6,
+    "times": 3.2
    },
    {
     "species": "queen_butterfly",
-    "reports": 21,
-    "times": 2.9
+    "reports": 20,
+    "times": 3.1
    }
   ],
   "sierra_nevada": [
    {
     "species": "black_bear",
     "reports": 4,
-    "times": 3.5
+    "times": 3.8
    },
    {
     "species": "black_bear_morph",
     "reports": 4,
-    "times": 3.5
+    "times": 3.8
    }
   ],
   "blue_mountains": [
    {
     "species": "fiddler_beetle_bluemtns",
     "reports": 4,
-    "times": 5
+    "times": 5.3
    }
   ],
   "atlantic_forest": [
    {
     "species": "tropical_house_gecko_mataatl",
     "reports": 6,
-    "times": 5.6
+    "times": 5.5
    },
    {
     "species": "black_witch_moth_mataatl",
-    "reports": 10,
-    "times": 4.3
+    "reports": 9,
+    "times": 3.9
    }
   ],
   "banff": [
@@ -91,12 +91,6 @@
     "times": 2.6
    }
   ],
-  "sky_islands": [
-   {
-    "species": "goulds_wild_turkey_sky",
-    "reports": 4,
-    "times": 4.2
-   }
-  ]
+  "sky_islands": []
  }
 }
