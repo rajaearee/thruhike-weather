@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T16:55:24.649Z",
+ "updated": "2026-12-25T16:55:40.160Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,88 +9,93 @@
    {
     "species": "american_kestrel_sb",
     "reports": 5,
-    "times": 4.8
+    "times": 4.7
    },
    {
     "species": "red_tailed_hawk_sb",
     "reports": 8,
-    "times": 2.7
+    "times": 2.6
    }
   ],
   "coastal": [
    {
     "species": "snowy_plover",
     "reports": 92,
-    "times": 17.4
+    "times": 16.1
    },
    {
     "species": "santa_cruz_black_salamander",
     "reports": 5,
-    "times": 11.5
+    "times": 10.6
    }
   ],
   "mojave_desert": [
    {
     "species": "desert_bighorn_mojave_morph",
     "reports": 6,
-    "times": 3.2
+    "times": 3.7
    },
    {
     "species": "queen_butterfly",
-    "reports": 20,
-    "times": 3.1
+    "reports": 15,
+    "times": 2.6
    }
   ],
   "sierra_nevada": [
    {
     "species": "black_bear",
     "reports": 4,
-    "times": 3.8
+    "times": 3.6
    },
    {
     "species": "black_bear_morph",
     "reports": 4,
-    "times": 3.8
+    "times": 3.6
    }
   ],
   "blue_mountains": [
    {
     "species": "fiddler_beetle_bluemtns",
     "reports": 4,
-    "times": 5.3
+    "times": 5.7
    }
   ],
   "atlantic_forest": [
    {
     "species": "tropical_house_gecko_mataatl",
     "reports": 6,
-    "times": 5.5
+    "times": 6
    },
    {
     "species": "black_witch_moth_mataatl",
     "reports": 9,
-    "times": 3.9
+    "times": 4.2
    }
   ],
   "banff": [
    {
     "species": "american_three_toed_woodpecker_banff",
     "reports": 4,
-    "times": 11.4
+    "times": 11.5
    },
    {
     "species": "elk_banff",
     "reports": 6,
-    "times": 4
+    "times": 4.1
    }
   ],
-  "rocky_mountain": [
+  "rocky_mountain": [],
+  "sky_islands": [
    {
-    "species": "elk_rmnp",
-    "reports": 6,
-    "times": 2.6
+    "species": "spotted_towhee_sky",
+    "reports": 4,
+    "times": 6.4
+   },
+   {
+    "species": "mexican_jay_sky",
+    "reports": 5,
+    "times": 3.5
    }
-  ],
-  "sky_islands": []
+  ]
  }
 }
