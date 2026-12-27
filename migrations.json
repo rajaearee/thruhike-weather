@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T15:58:18.255Z",
+ "updated": "2026-12-27T16:42:38.611Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -8,25 +8,20 @@
   "san_bernardino": [
    {
     "species": "american_kestrel_sb",
-    "reports": 6,
-    "times": 5.6
-   },
-   {
-    "species": "red_tailed_hawk_sb",
-    "reports": 9,
-    "times": 2.9
+    "reports": 5,
+    "times": 5.2
    }
   ],
   "coastal": [
    {
-    "species": "snowy_plover",
-    "reports": 94,
-    "times": 15.3
+    "species": "santa_cruz_black_salamander",
+    "reports": 8,
+    "times": 13.7
    },
    {
-    "species": "santa_cruz_black_salamander",
-    "reports": 9,
-    "times": 14.2
+    "species": "brant_goose",
+    "reports": 24,
+    "times": 8.8
    }
   ],
   "mojave_desert": [
@@ -36,52 +31,46 @@
     "times": 2.9
    },
    {
-    "species": "desert_bighorn_mojave_morph",
-    "reports": 4,
-    "times": 2.5
+    "species": "verdin",
+    "reports": 10,
+    "times": 2.6
    }
   ],
-  "sierra_nevada": [
-   {
-    "species": "black_bear",
-    "reports": 4,
-    "times": 3.9
-   },
-   {
-    "species": "black_bear_morph",
-    "reports": 4,
-    "times": 3.9
-   }
-  ],
+  "sierra_nevada": [],
   "blue_mountains": [
    {
     "species": "fiddler_beetle_bluemtns",
     "reports": 4,
-    "times": 6.4
+    "times": 5.8
+   },
+   {
+    "species": "cunninghams_skink_bluemtns",
+    "reports": 5,
+    "times": 2.6
    }
   ],
   "atlantic_forest": [
    {
-    "species": "black_witch_moth_mataatl",
-    "reports": 9,
+    "species": "tropical_house_gecko_mataatl",
+    "reports": 4,
     "times": 4.4
    },
    {
-    "species": "tropical_house_gecko_mataatl",
-    "reports": 4,
-    "times": 4.2
+    "species": "black_witch_moth_mataatl",
+    "reports": 6,
+    "times": 3.1
    }
   ],
   "banff": [
    {
     "species": "american_three_toed_woodpecker_banff",
     "reports": 5,
-    "times": 12.1
+    "times": 11.8
    },
    {
     "species": "elk_banff",
     "reports": 7,
-    "times": 4
+    "times": 3.9
    }
   ],
   "rocky_mountain": [],
@@ -89,12 +78,12 @@
    {
     "species": "spotted_towhee_sky",
     "reports": 4,
-    "times": 6.3
+    "times": 5.4
    },
    {
-    "species": "mexican_jay_sky",
+    "species": "coues_white_tailed_deer_sky",
     "reports": 4,
-    "times": 2.8
+    "times": 2.6
    }
   ]
  }
