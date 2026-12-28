@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T16:42:38.611Z",
+ "updated": "2026-12-28T20:24:56.690Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,31 +9,31 @@
    {
     "species": "american_kestrel_sb",
     "reports": 5,
-    "times": 5.2
+    "times": 5
    }
   ],
   "coastal": [
    {
     "species": "santa_cruz_black_salamander",
     "reports": 8,
-    "times": 13.7
+    "times": 12.9
    },
    {
     "species": "brant_goose",
-    "reports": 24,
-    "times": 8.8
+    "reports": 26,
+    "times": 8.7
    }
   ],
   "mojave_desert": [
    {
     "species": "loggerhead_shrike",
     "reports": 7,
-    "times": 2.9
+    "times": 2.8
    },
    {
     "species": "verdin",
-    "reports": 10,
-    "times": 2.6
+    "reports": 11,
+    "times": 2.8
    }
   ],
   "sierra_nevada": [],
@@ -41,49 +41,55 @@
    {
     "species": "fiddler_beetle_bluemtns",
     "reports": 4,
-    "times": 5.8
+    "times": 5.4
    },
    {
-    "species": "cunninghams_skink_bluemtns",
-    "reports": 5,
-    "times": 2.6
+    "species": "glossy_black_cockatoo_bluemtns",
+    "reports": 4,
+    "times": 2.8
    }
   ],
   "atlantic_forest": [
    {
-    "species": "tropical_house_gecko_mataatl",
-    "reports": 4,
-    "times": 4.4
+    "species": "black_witch_moth_mataatl",
+    "reports": 7,
+    "times": 3.8
    },
    {
-    "species": "black_witch_moth_mataatl",
+    "species": "channel_billed_toucan_mataatl",
     "reports": 6,
-    "times": 3.1
+    "times": 2.7
    }
   ],
   "banff": [
    {
+    "species": "coyote_banff",
+    "reports": 4,
+    "times": 28.4
+   },
+   {
     "species": "american_three_toed_woodpecker_banff",
     "reports": 5,
     "times": 11.8
-   },
-   {
-    "species": "elk_banff",
-    "reports": 7,
-    "times": 3.9
    }
   ],
-  "rocky_mountain": [],
+  "rocky_mountain": [
+   {
+    "species": "mule_deer_rmnp",
+    "reports": 9,
+    "times": 2.8
+   }
+  ],
   "sky_islands": [
    {
     "species": "spotted_towhee_sky",
     "reports": 4,
-    "times": 5.4
+    "times": 5.3
    },
    {
-    "species": "coues_white_tailed_deer_sky",
-    "reports": 4,
-    "times": 2.6
+    "species": "mexican_jay_sky",
+    "reports": 5,
+    "times": 2.9
    }
   ]
  }
