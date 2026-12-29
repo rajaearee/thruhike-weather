@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T20:24:56.690Z",
+ "updated": "2026-12-29T17:37:25.173Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,19 +9,24 @@
    {
     "species": "american_kestrel_sb",
     "reports": 5,
-    "times": 5
+    "times": 5.2
+   },
+   {
+    "species": "western_bluebird_sb",
+    "reports": 7,
+    "times": 3.5
    }
   ],
   "coastal": [
    {
     "species": "santa_cruz_black_salamander",
     "reports": 8,
-    "times": 12.9
+    "times": 12.5
    },
    {
     "species": "brant_goose",
-    "reports": 26,
-    "times": 8.7
+    "reports": 28,
+    "times": 8.9
    }
   ],
   "mojave_desert": [
@@ -41,24 +46,19 @@
    {
     "species": "fiddler_beetle_bluemtns",
     "reports": 4,
-    "times": 5.4
+    "times": 5.1
    },
    {
     "species": "glossy_black_cockatoo_bluemtns",
     "reports": 4,
-    "times": 2.8
+    "times": 2.6
    }
   ],
   "atlantic_forest": [
    {
     "species": "black_witch_moth_mataatl",
     "reports": 7,
-    "times": 3.8
-   },
-   {
-    "species": "channel_billed_toucan_mataatl",
-    "reports": 6,
-    "times": 2.7
+    "times": 4
    }
   ],
   "banff": [
@@ -75,16 +75,16 @@
   ],
   "rocky_mountain": [
    {
-    "species": "mule_deer_rmnp",
-    "reports": 9,
-    "times": 2.8
+    "species": "canada_jay_rmnp",
+    "reports": 6,
+    "times": 9.8
    }
   ],
   "sky_islands": [
    {
     "species": "spotted_towhee_sky",
     "reports": 4,
-    "times": 5.3
+    "times": 5.2
    },
    {
     "species": "mexican_jay_sky",
