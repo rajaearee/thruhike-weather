@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T17:34:36.004Z",
+ "updated": "2027-01-01T17:48:34.200Z",
  "windowDays": 14,
  "credit": "Sightings from iNaturalist",
  "source": "https://www.inaturalist.org/",
@@ -9,81 +9,87 @@
    {
     "species": "american_kestrel_sb",
     "reports": 5,
-    "times": 5.3
+    "times": 5.4
    },
    {
     "species": "western_bluebird_sb",
     "reports": 6,
-    "times": 3.1
+    "times": 3.2
    }
   ],
   "coastal": [
    {
     "species": "santa_cruz_black_salamander",
-    "reports": 9,
-    "times": 13.2
+    "reports": 10,
+    "times": 14.5
    },
    {
     "species": "brant_goose",
-    "reports": 32,
+    "reports": 33,
     "times": 9.3
    }
   ],
-  "mojave_desert": [],
+  "mojave_desert": [
+   {
+    "species": "loggerhead_shrike",
+    "reports": 8,
+    "times": 2.7
+   }
+  ],
   "sierra_nevada": [],
   "blue_mountains": [
    {
     "species": "nankeen_kestrel_bluemtns",
     "reports": 4,
-    "times": 7.4
+    "times": 7.3
    },
    {
     "species": "fiddler_beetle_bluemtns",
     "reports": 6,
-    "times": 6
+    "times": 5.9
    }
   ],
   "atlantic_forest": [
    {
     "species": "black_witch_moth_mataatl",
     "reports": 6,
-    "times": 3.3
+    "times": 3.5
    }
   ],
   "banff": [
    {
     "species": "coyote_banff",
-    "reports": 4,
-    "times": 24
+    "reports": 5,
+    "times": 27.6
    },
    {
     "species": "american_three_toed_woodpecker_banff",
     "reports": 5,
-    "times": 10
+    "times": 9.8
    }
   ],
   "rocky_mountain": [
    {
     "species": "canada_jay_rmnp",
-    "reports": 6,
-    "times": 6
+    "reports": 7,
+    "times": 6.4
    },
    {
     "species": "black_billed_magpie_rmnp",
-    "reports": 8,
-    "times": 2.6
+    "reports": 9,
+    "times": 2.7
    }
   ],
   "sky_islands": [
    {
     "species": "spotted_towhee_sky",
     "reports": 5,
-    "times": 6.2
+    "times": 5.9
    },
    {
     "species": "mexican_jay_sky",
-    "reports": 6,
-    "times": 3.3
+    "reports": 8,
+    "times": 4.2
    }
   ]
  }
